@@ -24,3 +24,16 @@ As I place holder I added the following lines.
 #include "framework.h"
 #include "basematrix.h"
 ```
+
+Once done it should compile and build.  When running it you should see th following output.
+
+```
+Created MatrixBase class
+Destroying MatrixBase object.
+```
+
+If you see an error like the following, then the MathLib wasn't correctly added to the MathLab project.
+
+```log
+Error	LNK2019	unresolved external symbol "public: __cdecl MathLib::MatrixBase<double>::MatrixBase<double>(unsigned __int64,unsigned __int64)" (??0?$MatrixBase@N@MathLib@@QEAA@_K0@Z) referenced in function main	MathLab	D:\Users\rlamb\projects\MathLab\MathLab\MathLab.obj	1	
+```

@@ -63,3 +63,7 @@ The next step is to point the linker to the compiled library.  Under **Linker ->
 When complete the Screen should look similar to the following.
 
 <img src="images/00_Configuration/AdditionalLibraryDirectories.png"></img>
+
+Then add the library MathLib.lib to the Additional Dependencies field on the Input panel.  When done it should look like the following.
+
+<img src="images/00_Configuration/Library_Input_Dependencies.png"></img>
