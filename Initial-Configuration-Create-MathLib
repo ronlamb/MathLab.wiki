@@ -1,0 +1,22 @@
+# Initial Configuration: Create MathLib project
+
+The next step is to create the MathLib project
+
+## Update to C++20 standard.
+
+In Solution Explorer right click on the MathLab Project, right click on "Solution MathLab"
+
+<img src="images/00_Configuration/Add_New_Project.png"></img>
+
+Choose "New Project", and in the next screen, enter "Static Library" in the search bar.
+
+<img src="images/00_Configuration/Choose_Static_Library.png"></img>
+
+Click Next.  On the next screen enter "MathLib" in the project name, and click Create.  
+The Solution Explorer should now look something like the following.
+
+<img src="images/00_Configuration/MathLib_Solution_Explorer.png"></img>
+
+Unfortunately, Visual Studio defaults to C++14, and so far I have been unable to set the 
+default to C++20. So you will have to update the standard to **ISO C++ 20 Standard**, 
+similarly tothe MathLab project.
