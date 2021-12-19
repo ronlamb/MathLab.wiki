@@ -1,7 +1,9 @@
 Welcome to the MathLab wiki!
 
-This wiki will describe the changes I did for each pass through.
+
 
 # Git Branches
+
+Below are a list of 
 
 [01.Configuration](Initial-Configuration)
