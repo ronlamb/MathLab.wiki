@@ -1,4 +1,4 @@
-# Initial Configuration: Create Stubb Library
+# 01.Configuration: Create Stubb Library
 
 After creating the project, Visual Studio will create the following header and cpp files.
 

@@ -1,4 +1,4 @@
-# Initial Configuration: Create MathLib project
+# 01.Configuration: Create MathLib project
 
 Visual Studio defaults to the C++14 standard. This project is developed in the C++20 standard.
 

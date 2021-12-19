@@ -1,9 +1,23 @@
 Welcome to the MathLab wiki!
 
+This project implements a few numerical classes, specifically a simple Vector class, as well as a
+more complex Matrix Class.
 
+The original version of this was part of a college course called "Numerical Methods" using Fortran.
+Over the years I have written this code many times, and have used it often to learn new features, 
+or as refresher for new standards.  I have written it in Java, Python.  Each time I write it and 
+throw it away when done.  The problem with this is I need to always go back and re-learn what I 
+learned previous times so I have decided to publish this in GitHub, for me as a refresher, and 
+for any other people.
+
+Hopefully whoever finds this can learn something.  Whether it's an example of how to write code,
+or how not to write, I'll leave that up to you.
 
 # Git Branches
 
-Below are a list of 
+I have divided the entire process of developing this library into individual branches listed below.
 
-[01.Configuration](Initial-Configuration)
+Below are a list of each Branch.
+
+[00.Template](Create-MathLab-Project)   Initial Template version
+[01.Configuration](Initial-Configuration)   Update Math Lab.

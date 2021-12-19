@@ -1,4 +1,4 @@
-# Initial Configuration: Setup MathLab project
+# 01.Configuration: Setup MathLab project
 
 Now that the project is setup we have to do a few things.  First off the version defaults to C++14.  However this project is in the new C++20 standard so we need to update to the new standared.
 

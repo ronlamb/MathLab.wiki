@@ -1,4 +1,4 @@
-# Initial Configuration: Create MathLab project
+# 00.Template: Create MathLab project
 
 ## Create a new Console Application
 

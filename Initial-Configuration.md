@@ -1,4 +1,4 @@
-# Initial Configuration
+# 01.Configuration
 
 ## Set Configuration Properties
 
@@ -10,7 +10,6 @@ I hadn't used Visual Studio for a while when I started this project, having code
 
 If you are pretty knowledgable on Visual Studio you can switch to the next section.
 
-* [Create MathLab project](Create-MathLab-Project)
 * [Setup MathLab project](Initial-Configuration-Setup-MathLab)
 * [Create MathLib project](Initial-Configuration-Create-MathLib)
 * [Create Stubb Library](Initial-Configuration-Stubb-Library)
