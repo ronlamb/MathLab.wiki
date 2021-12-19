@@ -1,7 +1,5 @@
 # Initial Configuration: Setup MathLab project
 
-Visual Studio defaults to the C++14 standard. This project is developed in the C++20 standard.
-
 ## Update to C++20 standard.
 
 In Solution Explorer right click on the MathLab Project
@@ -67,3 +65,5 @@ When complete the Screen should look similar to the following.
 Then add the library MathLib.lib to the Additional Dependencies field on the Input panel.  When done it should look like the following.
 
 <img src="images/00_Configuration/Library_Input_Dependencies.png"></img>
+
+Now you need to create create MathLib project so click on [Create MathLib project](Initial-Configuration-Create-MathLib).

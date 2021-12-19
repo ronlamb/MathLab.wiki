@@ -20,3 +20,23 @@ The Solution Explorer should now look something like the following.
 Unfortunately, Visual Studio defaults to C++14, and so far I have been unable to set the 
 default to C++20. So you will have to update the standard to **ISO C++ 20 Standard**, 
 similarly tothe MathLab project.
+
+## Add dependency of MathLib to MathLab
+
+When building the project using "Build Solution" it will fail to build due to a missing MathLib.lib.  To fix this I update the dependencies as follows.
+
+<table>
+<tr><th>Right click on MathLab Project<br>
+Select Build Dependencies -> Project Dependencies
+</th>
+<th>Select MathLab in the Projects DropDown<br>
+And select the checkbox for MathLib in Depends On
+</th>
+</tr>
+<tr>
+<td><img src="images/00_Configuration/Select_Project_Dependencies.png"></img></td>
+<td><img src="images/00_Configuration/Project_Dependencies.png"></img></td>
+</tr>
+</table>
+
+Click OK and save, and the initial project build setup is complete, so now we just need to [Create Stubb Library](Initial-Configuration-Stubb-Library), to finish.

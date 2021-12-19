@@ -37,3 +37,5 @@ If you see an error like the following, then the MathLib wasn't correctly added 
 ```log
 Error	LNK2019	unresolved external symbol "public: __cdecl MathLib::MatrixBase<double>::MatrixBase<double>(unsigned __int64,unsigned __int64)" (??0?$MatrixBase@N@MathLib@@QEAA@_K0@Z) referenced in function main	MathLab	D:\Users\rlamb\projects\MathLab\MathLab\MathLab.obj	1	
 ```
+
+At this point you are done so go back to [Initial Configuraion](Initial-Configuration).
