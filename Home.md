@@ -16,8 +16,11 @@ or how not to write, I'll leave that up to you.
 # Git Branches
 
 I have divided the entire process of developing this library into individual branches listed below.
+Some branches have links with detailed information, others are just a description of what the branch is.
+
+The ones with details are either where I struggled, or where I learned some useful information.
 
 Below are a list of each Branch.
 
-[00.Template](Create-MathLab-Project)   Initial Template version
-[01.Configuration](Initial-Configuration)   Update Math Lab.
+* [00.Template](Create-MathLab-Project) - Create the initial Project. 
+* [01.Configuration](Initial-Configuration) - Setup initial configuration of the project.
