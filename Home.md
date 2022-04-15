@@ -20,7 +20,7 @@ Some branches have links with detailed information, others are just a descriptio
 
 The ones with details are either where I struggled, or where I learned some useful information.
 
-Below are a list of each Branch.
+Below is a list of each Branch.
 
 * [00.Template](Create-MathLab-Project) - Create the initial Project. 
 * [01.Configuration](Initial-Configuration) - Setup initial configuration of the project.
