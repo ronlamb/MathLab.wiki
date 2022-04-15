@@ -23,8 +23,8 @@ The ones with details are either where I struggled, or where I learned some usef
 Below is a list of each Branch.
 
 * [00.Template](Create-MathLab-Project) - Create the initial Project.
-   ToDo:
-   - 00.Template.xcode - Mac XCode project
+   - ToDo:
+      - 00.Template.xcode - Mac XCode project
 * [01.Configuration](Initial-Configuration) - Setup initial configuration of the project.
 * 02.Vector - A simple vector template class.
 * [03.Instrumentation](Instrumentation) - Simple instrumentation class I use when no instrumentation exists or when I want to get more fine grained.
