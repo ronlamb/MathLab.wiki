@@ -31,4 +31,5 @@ Below is a list of each Branch.
 * 06.Vector_OpenMP - Converted threaded implementation to OpenMP.
 * 07.Matix - Original Matrix Version
 * [08.TestCases](Test-Cases) - Converted several test cases into YAML files.
+* 09.MatrixRedo - Redo matrix Logic
 * 10.Makefile - Implement make file - Initial version is on OSX
